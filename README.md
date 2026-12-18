@@ -1,5 +1,8 @@
 # Hengxing Qi
 
+**Joint BSc Programme in Biomedical Informatics**\
+The University of Edinburgh & Zhejiang University
+
 ## Research Projects
 
 *Undergraduate coursework*
