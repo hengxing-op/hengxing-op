@@ -1,5 +1,15 @@
 # Hengxing Qi
 
+## Research Projects
+
+*Undergraduate coursework*
+
+**[Doublet detection in single-cell RNA-seq](https://github.com/hengxing-op/miniproject7-doublet-benchmark)**\
+I benchmarked four methods against cell hashing labels and tested their sensitivity at low doublet rates.
+
+**[Modelling oxytocin neuron firing](https://github.com/hengxing-op/CMML-miniproject1)**\
+I tested whether adding depolarising afterpotentials to a neuron model improved its fit to recorded interspike intervals.
+
 ## [UnderSlide](https://underslide.com/)
 
 **Creator and developer** · July 2026 – present
