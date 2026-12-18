@@ -5,8 +5,6 @@ The University of Edinburgh & Zhejiang University
 
 ## Research Projects
 
-*Undergraduate coursework*
-
 **[Doublet detection in single-cell RNA-seq](https://github.com/hengxing-op/miniproject7-doublet-benchmark)**\
 I benchmarked four methods against cell hashing labels and tested their sensitivity at low doublet rates.
 
