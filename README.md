@@ -15,7 +15,7 @@ I tested whether adding depolarising afterpotentials to a neuron model improved 
 
 **Creator and developer** · July 2026 – present
 
-I built UnderSlide to help students understand lectures, **page by page.** I designed the reader, added AI explanations for PDFs and linked practice questions to their source slides. I also adapted open teaching materials into 10 demo lectures with 200 slides.
+I built UnderSlide to help students understand lectures, **page by page.** I designed the reader so students can see each slide alongside its explanation and return to it from a practice question. I also adapted open teaching materials into 10 demo lectures with 200 slides.
 
 [underslide.com/about](https://underslide.com/about) · [Explore image segmentation](https://underslide.com/demo?lecture=machine-learning&page=4) · [Project showcase](https://github.com/hengxing-op/UnderSlide-Showcase)
 
