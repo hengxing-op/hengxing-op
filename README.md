@@ -19,6 +19,6 @@ I built UnderSlide to help students understand lectures, **page by page.** I des
 
 [underslide.com/about](https://underslide.com/about) · [Explore image segmentation](https://underslide.com/demo?lecture=machine-learning&page=4) · [Project showcase](https://github.com/hengxing-op/UnderSlide-Showcase)
 
-[![UnderSlide showing a microscope image and its segmentation mask beside the explanation](https://raw.githubusercontent.com/hengxing-op/UnderSlide-Showcase/2131de5d685b4f9c75b5f1b1f7594ecb26f8fed1/images/slide-reader.png)](https://underslide.com/demo?lecture=machine-learning&page=4)
+[![UnderSlide showing a microscope image and its segmentation mask beside the explanation](https://raw.githubusercontent.com/hengxing-op/UnderSlide-Showcase/9dee1ff1a3c0752aa8865667ad1b5f0b137b570c/images/slide-reader.png)](https://underslide.com/demo?lecture=machine-learning&page=4)
 
 [Teaching material credits](https://github.com/hengxing-op/UnderSlide-Showcase#teaching-material-credits)
