@@ -5,6 +5,10 @@ The University of Edinburgh & Zhejiang University
 
 ## Research Projects
 
+**[SpikeLedger — SEEG spike detection and review](https://github.com/hengxing-op/SpikeLedger)**\
+I developed an offline application for detecting and reviewing candidate spikes in stereo-EEG recordings. Researchers can inspect waveforms, adjust peak locations and export their decisions with a record of each edit.\
+[Try the interactive review demo with synthetic data](https://hengxing-op.github.io/SpikeLedger/)
+
 **[Doublet detection in single-cell RNA-seq](https://github.com/hengxing-op/miniproject7-doublet-benchmark)**\
 I benchmarked four methods against cell hashing labels and tested their sensitivity at low doublet rates.
 
